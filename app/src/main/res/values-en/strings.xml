@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Finance</string>
+    <string name="menu_statistics">Statistics</string>
+    <string name="title_activity_statistics">Statistics</string>
+    <string name="title_activity_add_transaction">Add Transaction</string>
+    <string name="amount_format">%.0f ₽</string>
+    <string name="amount_with_decimal">%.2f ₽</string>
+</resources>
